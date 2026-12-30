@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">VeeBuilds — Frontend Developer</title>
+  <desc id="desc">An editorial cream and burgundy banner for Victoria Archibong's developer profile.</desc>
+  <rect width="1200" height="320" rx="22" fill="#F3EFE7"/>
+  <circle cx="1080" cy="72" r="150" fill="#E7DED2"/>
+  <circle cx="1080" cy="72" r="104" fill="none" stroke="#9A625C" stroke-width="1.5" opacity=".55"/>
+  <circle cx="1080" cy="72" r="72" fill="none" stroke="#9A625C" stroke-width="1.5" opacity=".45"/>
+  <path d="M880 320C960 215 1040 170 1200 160" fill="none" stroke="#9A625C" stroke-width="2" opacity=".45"/>
+  <path d="M930 320C1000 230 1090 205 1200 205" fill="none" stroke="#9A625C" stroke-width="1.5" opacity=".35"/>
+  <text x="76" y="78" fill="#81514C" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">VICTORIA ARCHIBONG</text>
+  <text x="72" y="178" fill="#292522" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="-2">VeeBuilds.</text>
+  <text x="78" y="224" fill="#514A45" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="1.5">FRONTEND DEVELOPER</text>
+  <line x1="78" y1="254" x2="420" y2="254" stroke="#B78B80" stroke-width="2"/>
+  <text x="78" y="286" fill="#756A61" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">BUILDING THOUGHTFUL DIGITAL EXPERIENCES</text>
+  <text x="1080" y="278" text-anchor="middle" fill="#81514C" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic">Lagos · Nigeria</text>
+</svg>
